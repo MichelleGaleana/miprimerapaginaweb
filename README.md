@@ -1,1 +1,1 @@
-Práctica sobre la creación de mi primera página web como parte de as actividades del programa Mujer Digital de Junior Achievement.
+Práctica sobre la creación de mi primera página web como parte de las actividades del programa Mujer Digital de Junior Achievement.
